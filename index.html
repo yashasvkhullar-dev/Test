@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0d0e0f" />
+  <meta name="description" content="Corvo analyzes how businesses operate, finds high-value problems, and implements the technology that removes them." />
+  <title>Corvo — Business Systems & Technology Optimization</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">
+      <span class="corvo-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div class="loader-word">CORVO</div>
+    </div>
+    <div class="loader-line"></div>
+    <p>Find what costs. Fix what matters.</p>
+    <div class="loader-percent" id="loaderPercent">0%</div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="topbar" id="topbar">
+    <a href="#top" class="brand magnetic" aria-label="Corvo home">
+      <span class="corvo-icon small" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>CORVO</span>
+    </a>
+    <div class="topbar-center">Business systems / technology / outcomes</div>
+    <button class="menu-btn magnetic" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span>MENU</span><b></b>
+    </button>
+  </header>
+
+  <nav class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <div class="menu-grid">
+      <div class="menu-meta">
+        <span>Navigate</span>
+        <p>Problems first.<br/>Technology second.</p>
+      </div>
+      <div class="menu-links">
+        <a href="#about" class="menu-link"><em>01</em><span>About</span></a>
+        <a href="#work" class="menu-link"><em>02</em><span>Work</span></a>
+        <a href="#expertise" class="menu-link"><em>03</em><span>Expertise</span></a>
+        <a href="#recognition" class="menu-link"><em>04</em><span>Recognition</span></a>
+        <a href="#insights" class="menu-link"><em>05</em><span>Insights</span></a>
+        <a href="#contact" class="menu-link"><em>06</em><span>Contact</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero section-dark" id="hero">
+      <div class="hero-shell" id="heroShell">
+        <div class="eyebrow reveal">BUSINESS SYSTEMS & TECHNOLOGY OPTIMIZATION</div>
+        <h1 class="hero-title">
+          <span class="reveal">Find the problem.</span>
+          <span class="reveal italic">Unlock the upside.</span>
+        </h1>
+        <div class="hero-bottom reveal">
+          <p>We analyze how your business actually works, uncover high-value bottlenecks, and deploy the right technology to remove them.</p>
+          <a href="#contact" class="cta-pill magnetic"><span>Find your biggest opportunity</span><b>↗</b></a>
+        </div>
+
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="orbit-node n1"><span>PEOPLE</span></div>
+          <div class="orbit-node n2"><span>PROCESS</span></div>
+          <div class="orbit-node n3"><span>DATA</span></div>
+          <div class="orbit-node n4"><span>SYSTEMS</span></div>
+          <div class="orbit-core"><span>C</span></div>
+        </div>
+      </div>
+      <div class="scroll-cue"><span>SCROLL TO DIAGNOSE</span><i></i></div>
+    </section>
+
+    <section class="manifesto section-light" id="about">
+      <div class="section-kicker reveal"><span>01</span> The Opportunity</div>
+      <div class="manifesto-grid">
+        <h2 class="display reveal">Most firms sell <em>activity.</em><br/>We pursue <strong>economic impact.</strong></h2>
+        <div class="manifesto-copy reveal">
+          <p>Corvo starts before the tool. We map the business, trace how value moves, locate the friction, and quantify what it is costing you.</p>
+          <p class="muted">Then we decide whether the answer is AI, automation, software, integration, process redesign—or something simpler.</p>
+        </div>
+      </div>
+      <div class="statement-strip reveal">
+        <span>TECHNOLOGY CHANGES.</span><span class="serif">EXPENSIVE BUSINESS PROBLEMS DON'T.</span>
+      </div>
+    </section>
+
+    <section class="system-map section-dark" id="work">
+      <div class="section-kicker reveal"><span>02</span> The Corvo System</div>
+      <div class="map-heading">
+        <h2 class="display reveal">From noise to<br/><em>one clear move.</em></h2>
+        <p class="reveal">We inspect the whole machine, then focus effort where the economics are strongest.</p>
+      </div>
+
+      <div class="map-stage" id="mapStage">
+        <svg class="map-lines" viewBox="0 0 1200 650" preserveAspectRatio="none" aria-hidden="true">
+          <path class="flow-path" d="M120,130 C330,70 410,240 575,260 C760,280 800,115 1080,150"/>
+          <path class="flow-path secondary" d="M120,500 C330,560 430,400 580,390 C790,375 845,545 1080,500"/>
+          <path class="flow-path tertiary" d="M575,260 C590,300 590,350 580,390"/>
+        </svg>
+        <div class="map-card map-a reveal-card">
+          <span>INPUT</span><h3>Your business</h3><p>People · workflows · systems · data · economics</p>
+        </div>
+        <div class="map-card map-b reveal-card">
+          <span>DIAGNOSE</span><h3>Find the drag</h3><p>Leakage · delays · repetition · errors · missed capacity</p>
+        </div>
+        <div class="map-core reveal-card">
+          <div class="pulse"></div>
+          <span>PRIORITY</span>
+          <strong>$50K+</strong>
+          <small>economic-impact opportunity</small>
+        </div>
+        <div class="map-card map-c reveal-card">
+          <span>DESIGN</span><h3>Choose the weapon</h3><p>AI · automation · integration · software · process</p>
+        </div>
+        <div class="map-card map-d reveal-card">
+          <span>OUTPUT</span><h3>Measured upside</h3><p>More revenue · less cost · more capacity · faster cash</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section-sand" id="expertise">
+      <div class="process-head">
+        <div class="section-kicker reveal"><span>03</span> How We Work</div>
+        <h2 class="display reveal">We don't automate<br/>random tasks.</h2>
+        <p class="reveal">We find the work worth changing.</p>
+      </div>
+
+      <div class="stack" id="stack">
+        <article class="stack-card">
+          <div class="card-index">01</div>
+          <div class="card-main"><span>UNDERSTAND</span><h3>We learn how the business makes money.</h3><p>Enough to see what matters. Not enough to bury you in workshops.</p></div>
+          <div class="mini-diagram"><i></i><b></b><i></i></div>
+        </article>
+        <article class="stack-card">
+          <div class="card-index">02</div>
+          <div class="card-main"><span>MAP</span><h3>We trace where work, data and decisions move.</h3><p>The hidden handoffs usually tell us where the value is leaking.</p></div>
+          <div class="mini-diagram network"><i></i><i></i><i></i><i></i></div>
+        </article>
+        <article class="stack-card">
+          <div class="card-index">03</div>
+          <div class="card-main"><span>QUANTIFY</span><h3>We put a dollar value on the problem.</h3><p>If the economics are weak, we leave it alone. If they're strong, it moves up the board.</p></div>
+          <div class="mini-metric"><span>IMPACT</span><strong>$50K+</strong><div><b></b></div></div>
+        </article>
+        <article class="stack-card">
+          <div class="card-index">04</div>
+          <div class="card-main"><span>BUILD</span><h3>We deploy the solution—not the buzzword.</h3><p>The best technology wins. Your team gets the outcome, not another system to babysit.</p></div>
+          <div class="tool-cloud"><span>AI</span><span>API</span><span>OPS</span><span>DATA</span><span>CODE</span></div>
+        </article>
+        <article class="stack-card">
+          <div class="card-index">05</div>
+          <div class="card-main"><span>COMPOUND</span><h3>Then we find the next constraint.</h3><p>One solved bottleneck creates room to attack the next. That's where growth compounds.</p></div>
+          <div class="growth-chart"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="outcomes section-light">
+      <div class="section-kicker reveal"><span>04</span> What We Optimize</div>
+      <div class="outcomes-grid">
+        <div class="outcome-big reveal">
+          <p>We look for</p>
+          <strong>LEAKAGE</strong>
+          <span class="swap-word" data-words="REVENUE,CAPACITY,CASH,TIME,MARGIN">REVENUE</span>
+        </div>
+        <div class="outcome-list">
+          <article class="outcome-row reveal"><span>01</span><h3>Revenue</h3><p>Lost leads, missed renewals, slow follow-up, conversion friction.</p><b>↗</b></article>
+          <article class="outcome-row reveal"><span>02</span><h3>Operations</h3><p>Bottlenecks, repetition, poor handoffs, avoidable exceptions.</p><b>↗</b></article>
+          <article class="outcome-row reveal"><span>03</span><h3>Finance</h3><p>Slow collections, billing errors, working-capital drag, spend leakage.</p><b>↗</b></article>
+          <article class="outcome-row reveal"><span>04</span><h3>Systems</h3><p>Disconnected tools, duplicate data, manual re-entry, weak visibility.</p><b>↗</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="growth section-dark">
+      <div class="section-kicker reveal"><span>05</span> The Compounding Effect</div>
+      <div class="growth-layout">
+        <div class="growth-copy">
+          <h2 class="display reveal">Fix the constraint.<br/><em>Raise the ceiling.</em></h2>
+          <p class="reveal">Growth rarely needs another dashboard. It needs the constraint removed.</p>
+        </div>
+        <div class="growth-machine reveal" id="growthMachine">
+          <div class="machine-row"><span class="machine-label">CURRENT CAPACITY</span><div class="bar"><i style="--w:42%"></i></div><strong>42</strong></div>
+          <div class="machine-arrow">↓</div>
+          <div class="machine-chip">CORVO / CONSTRAINT REMOVED</div>
+          <div class="machine-arrow">↓</div>
+          <div class="machine-row accent"><span class="machine-label">AVAILABLE CAPACITY</span><div class="bar"><i style="--w:86%"></i></div><strong>86</strong></div>
+          <div class="machine-footer"><span>same team</span><span>better system</span><span>more output</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="selected section-light" id="recognition">
+      <div class="section-kicker reveal"><span>06</span> Work & Proof</div>
+      <div class="selected-head">
+        <h2 class="display reveal">Outcomes over<br/><em>vanity signals.</em></h2>
+        <p class="reveal">No invented awards. No borrowed credibility. This section is reserved for measured client results as Corvo earns them.</p>
+      </div>
+      <div class="proof-grid">
+        <article class="proof-card reveal-card"><span>CASE 001</span><strong>COMING</strong><p>Economic impact / before → after / implementation story.</p></article>
+        <article class="proof-card reveal-card"><span>CASE 002</span><strong>COMING</strong><p>Revenue recovered / capacity created / bottleneck removed.</p></article>
+        <article class="proof-card reveal-card dark"><span>STANDARD</span><strong>MEASURE IT.</strong><p>If we can't show what changed, the work isn't finished.</p></article>
+      </div>
+    </section>
+
+    <section class="expertise-list section-sand">
+      <div class="section-kicker reveal"><span>07</span> Expertise</div>
+      <div class="expertise-rows">
+        <div class="expertise-row reveal"><span>01</span><h3>Business Systems Analysis</h3><p>See the whole machine before changing a part.</p></div>
+        <div class="expertise-row reveal"><span>02</span><h3>Operational Diagnostics</h3><p>Find the bottleneck, leakage and wasted capacity.</p></div>
+        <div class="expertise-row reveal"><span>03</span><h3>Economic Prioritization</h3><p>Put dollars against friction and attack the highest-value constraint.</p></div>
+        <div class="expertise-row reveal"><span>04</span><h3>Technology Architecture</h3><p>Choose the simplest stack capable of producing the result.</p></div>
+        <div class="expertise-row reveal"><span>05</span><h3>Implementation</h3><p>Design, integrate, test and deploy without handing you another project to manage.</p></div>
+        <div class="expertise-row reveal"><span>06</span><h3>Continuous Optimization</h3><p>Measure the result. Find the next constraint. Repeat.</p></div>
+      </div>
+    </section>
+
+    <section class="insights section-light" id="insights">
+      <div class="section-kicker reveal"><span>08</span> Thinking</div>
+      <div class="insights-head"><h2 class="display reveal">Ideas worth<br/><em>operating on.</em></h2></div>
+      <div class="insight-grid">
+        <article class="insight-card reveal-card"><span>FIELD NOTE / 001</span><h3>Technology should enter after the diagnosis.</h3><p>Why starting with a tool usually produces small solutions to badly framed problems.</p><a href="#contact">Discuss this →</a></article>
+        <article class="insight-card reveal-card"><span>FIELD NOTE / 002</span><h3>The best automation is sometimes no automation.</h3><p>When process redesign or existing software beats custom complexity.</p><a href="#contact">Discuss this →</a></article>
+        <article class="insight-card reveal-card"><span>FIELD NOTE / 003</span><h3>Every constraint has an economic signature.</h3><p>How to separate annoying tasks from problems worth real investment.</p><a href="#contact">Discuss this →</a></article>
+      </div>
+    </section>
+
+    <section class="contact section-dark" id="contact">
+      <div class="contact-orb" aria-hidden="true"></div>
+      <div class="contact-copy">
+        <div class="section-kicker reveal"><span>09</span> Start Here</div>
+        <h2 class="display reveal">Tell us where it hurts.<br/><em>We'll find what it's worth.</em></h2>
+        <p class="reveal">Bring the business. We'll bring the diagnosis, the architecture, and the implementation.</p>
+        <a class="mega-cta magnetic reveal" href="mailto:hello@corvo.example?subject=Find%20my%20biggest%20opportunity"><span>START THE CONVERSATION</span><b>↗</b></a>
+      </div>
+      <footer>
+        <a href="#top" class="brand"><span class="corvo-icon small"><i></i><i></i><i></i></span><span>CORVO</span></a>
+        <p>Business Systems & Technology Optimization</p>
+        <span>© 2026 CORVO</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
